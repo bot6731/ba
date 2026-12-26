@@ -1,0 +1,65 @@
+{
+  "item": {
+    "id": "com.bot.turtlesoup.finale",
+    "restype": "quick_app",
+    "name": "海龟汤三部曲之终曲",
+    "description": "海龟汤三部曲之终曲\n\n一段看似平常的故事，往往藏着最不寻常的真相。读完汤面，寻找线索，逐步拼出故事背后的答案。\n\n趣味、悬疑、诡异、超恐怖四种模式，共 4000 道海龟汤。卡在关键处时，点击提示逐条揭开线索；想先留下悬念，也可以继续下一碗，之后再回来推理。\n\n专为手环小屏设计，支持胶囊屏与方屏布局。碎片时间来一局，看看你能否在真相揭晓前，猜中最后的反转。自愿付费⬇️bot.kealnb.cc                                                                 与前两代不同，比前两代更好玩也更优质",
+    "preview": [
+      "media/1000128046.jpg",
+      "media/1000128048.jpg",
+      "media/1000128047.jpg"
+    ],
+    "icon": "media/1000128033.png",
+    "cover": "media/1000128045.jpg",
+    "author": [
+      {
+        "name": "bot6",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.1.0",
+      "file_name": "downloads/海龟汤三部曲之终曲-方屏款.release.rpk",
+      "versionCode": 5
+    },
+    "xmrw5xring": {
+      "version": "1.1.0",
+      "file_name": "downloads/海龟汤三部曲之终曲-方屏款.release.rpk",
+      "versionCode": 5
+    },
+    "xmrw6": {
+      "version": "1.1.0",
+      "file_name": "downloads/海龟汤三部曲之终曲-方屏款.release.rpk",
+      "versionCode": 5
+    },
+    "xmb10p": {
+      "version": "1.1.0",
+      "file_name": "downloads/海龟汤三部曲之终曲-方屏款.release.rpk",
+      "versionCode": 5
+    },
+    "xmb11nfc": {
+      "version": "1.1.4",
+      "file_name": "downloads/海龟汤三部曲之终曲-胶囊款.release.rpk",
+      "versionCode": 9
+    },
+    "xmb9": {
+      "version": "1.1.4",
+      "file_name": "downloads/海龟汤三部曲之终曲-胶囊款.release.rpk",
+      "versionCode": 9
+    },
+    "xmb11": {
+      "version": "1.1.4",
+      "file_name": "downloads/海龟汤三部曲之终曲-胶囊款.release.rpk",
+      "versionCode": 9
+    },
+    "xmb9p": {
+      "version": "1.1.0",
+      "file_name": "downloads/海龟汤三部曲之终曲-方屏款.release.rpk",
+      "versionCode": 5
+    }
+  },
+  "ext": {}
+}
